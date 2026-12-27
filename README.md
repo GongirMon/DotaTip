@@ -1,3 +1,5 @@
+THERE IS COIN SOUND NOW FOR BETTER EXPERIENCE
+
 DotaTip
 
 How to install
