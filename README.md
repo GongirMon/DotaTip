@@ -1,11 +1,10 @@
 THERE IS COIN SOUND NOW FOR BETTER EXPERIENCE
+UI_COINS.mp3 (you can download it and set it up in the plugin settings).
 
-DotaTip
+How to install:
 
-How to install
+Click on DotaTip.plugin.js to download it (using the button on the right).
 
-1. Download Dotatip.plugin.js.
-2. Drop it into your BetterDiscord plugins folder (Discord Settings -> BetterDiscord -> Plugins -> Open Plugins Folder).
 3. Turn on DotaTip in the list (press Ctrl + R if it does not show up right away).
 4. Right-click someone on a server and click Tip.
 
