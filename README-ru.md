@@ -1,10 +1,11 @@
-DotaTip
 В чат ничего не отправляется.
+
+НА САЙТЕ ЕСТЬ ЕЩЕ ЗВУК UI_COINS.mp3 (Его скачать и можно в настройках плагина установить)
 
 Как установить
 
-1. Скачай Dotatip.plugin.js.
-2. Закинь файл в папку плагинов BetterDiscord (Настройки Discord -> BetterDiscord -> Plugins -> Open Plugins Folder).
+Тыкни на DotaTip.plugin.js и скачай (кнопочка справа)
+Закинь файл в папку плагинов BetterDiscord (Настройки Discord -> BetterDiscord -> Plugins -> Open Plugins Folder).
 3. Включи DotaTip в списке (если не появился сразу, нажми Ctrl + R).
 4. Нажми правой кнопкой по человеку на сервере и выбери Tip.
 
